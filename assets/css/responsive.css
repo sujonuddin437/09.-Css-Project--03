@@ -1,0 +1,92 @@
+@media (max-width:576px){
+     /* ========================== NAV START ======================== */
+     .container{
+        width: 100%;
+        
+     }
+     #nav{
+      padding: 20px;
+     }
+     #nav .row .menu, #nav .sign_up{
+        display: none;
+     }
+     #nav .row .menu_bar {
+      display: block;
+      text-align: left;
+      
+     }
+      /* ========================== HERO START ======================== */
+
+#hero .content{
+   width: 100%;
+   
+}
+#hero .img{
+   width: 100%;
+   text-align: center;
+}
+#hero .img img{
+   width: 80%;
+   padding-top:50px ;
+}
+
+#hero .content h2 {
+   font-size: 32px;
+}
+#hero .content p{
+   font-size: 13px;
+
+}
+
+#hero .container{
+   
+   
+   padding: 30px;
+}
+#hero .content a{
+   font-size: 13px;
+   padding: 14px 29px;
+}
+#hero .content p {
+   padding-bottom: 50px;
+}
+
+ /* ========================== HEDER ======================== */
+ .div div{
+   padding: 20px;
+ 
+ }
+  /* ========================== COMMUNITY ======================== */
+
+   #community .card {
+      width: 100%;
+   }
+#community .heading h4 {
+   font-size: 26px;
+}
+#community .heading {
+   padding: 10px;
+}
+ /* ========================== MORE ======================== */
+ #more .img{
+   width: 100%;
+ }
+ #more .img img {
+   width: 80%;
+ }
+#more .content {
+   width: 100%;
+   
+}
+#more .row h2 {
+   font-size: 25px;
+}
+#more .row p {
+   font-size: 10px;
+}
+#more .content a{
+   font-size: 13px;
+   padding: 14px 29px;
+}
+
+   }
